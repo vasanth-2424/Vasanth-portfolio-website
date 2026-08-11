@@ -1,0 +1,6 @@
+{
+  "name": "VASANTH - AI & Full Stack Developer Portfolio",
+  "description": "A premium, Apple & Vercel-inspired personal developer portfolio for VASANTH featuring 3D interactive workspace, Lenis smooth scrolling, glassmorphism, dynamic filtering, and a full CRUD Admin Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
