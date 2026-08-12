@@ -1,53 +1,18 @@
-# 🌐 My Portfolio
+## Vasanth A | Portfolio
 
-Welcome to my personal portfolio website!
+My personal portfolio website showcasing my skills, projects, education, achievements, and experience.
 
-## 👨‍💻 About Me
-
-Hi, I'm **Vasanth A**, a B.Tech student specializing in **Artificial Intelligence & Data Science** at KPR Institute of Engineering and Technology.
-
-I am interested in:
-- Full Stack Development
-- Artificial Intelligence
-- Data Science
-- UI/UX Design
-
-## 🛠️ Skills
-
-- HTML
-- CSS
-- JavaScript
+## Tech Stack
 - React
-- Java
-- Python
-- Node.js
-- Express.js
-- MySQL
-- MongoDB
-- Supabase
+- TypeScript
+- Tailwind CSS
+- Vite
 
-## 📂 Projects
-
-- Placement Data Analysis & Prediction
+## Projects
+- AI Face Detector
 - Student Record Management System
-- Email Spam Detector
-- Face Detector
+- Email Spam Detection System
+- Placement Data Analysis
 
-## 🏆 Achievement
-
-- Participated in Smart India Hackathon
-
-## 🎓 Education
-
-**B.Tech – Artificial Intelligence & Data Science**  
-KPR Institute of Engineering and Technology
-
-## 📬 Contact
-
-- GitHub: [Your GitHub](#)
-- LinkedIn: [Your LinkedIn](#)
-- Email: [Your Email](#)
-
----
-
-⭐ Thanks for visiting my portfolio!
+## Contact
+Email: vasanthx24@gmail.com
